@@ -1,21 +1,29 @@
-Ésta es la wiki de Gestor de Tareas.
+-- Gestor de Tareas --
+
+Cliente: Banda Musical "Cordoba Rockabilly"
+-------------------------
+El cliente solicitó una agenda/gestor en forma simple y práctica para organizar sus tareas diarias , semanales y mensuales. 
+Busca una herramienta que le permita:
+
+- Anotar tareas y ensayos/próximas fechas/promociones de los eventos
+- Marcar cuáles ya están hechas
+- Ver todo en una interfaz clara
+- Usarla sin complicaciones técnicas
+
+Además, desea que la aplicación sea liviana, sin necesidad de instalar programas complejos ni tener conocimientos avanzados.
+
+--------------------------
+Justificación del Proyecto
+
+Este proyecto surge para responder a una necesidad básica: organizar el tiempo y las responsabilidades del grupo , de una manera accesible para todos.
+Desarrollé un gestor de tareas en Python que cumple con esos objetivos de manera accesible, visual y simple de usar.
+Mi objetivo fué brindar una solución real y simple para resolver un problema cotidiano , tal como lo solicitó mi cliente.
 
 
-La planificación inicial-
+La interfaz fue creada con `tkinter` para que cualquier persona pueda utilizarla (sin depender de la consola)
 
-Organicé el trabajo por tareas y tiempo , para facilitar su realización , ya que fué hecho todo por mí.
-Primeramente analicé los plazos de entrega , y con ello dividí por secciones todo lo realizado.
-Fue importante también tener presente desde el primer momento el objetivo ; resolver lo cotidiano de manera simple ,  y el alcance de este proyecto , con esto resolví que sería para un grupo reducido de personas primeramente.
-
-Luego de estos pasos , elegí las herramientas que utilizaría:
-
+Utilicé las siguientes herramientas:
 -VSCode (creación del código)
 -Python (ejecutar y corregir código)
--Git (repositorio)
-y por supuesto la misma app Gestor de Tareas , luego de probarla y compartirla con algunas personas y recibir sus opiniones con respecto al funcionamiento.
-
-Realizar esta planificación me facilitó la distribución del tiempo y con esto la realización de todas las tareas. 
-
-El objetivo fue alcanzado, desde mi punto de vista , pues dicha aplicación ayuda a organizar de manera simple y practica los quehaceres diarios , en un formato simple y  fácil de usar.-
-
-
+-Git (repositorio) 
+-------------------------
